@@ -1,0 +1,102 @@
+body{
+background: linear-gradient(135deg,#eef2f3,#d9e4f5);
+font-family: "Segoe UI", sans-serif;
+}
+
+
+.dashboard-title{
+font-weight:700;
+color:#333;
+letter-spacing:1px;
+}
+
+
+.filter-btn{
+border-radius:20px;
+padding:6px 18px;
+font-weight:500;
+transition:all .3s;
+}
+
+.filter-btn:hover{
+transform:translateY(-2px);
+box-shadow:0 5px 12px rgba(0,0,0,0.2);
+}
+
+/* Product card */
+.product-card{
+border:none;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 6px 18px rgba(0,0,0,0.1);
+transition:all .3s;
+background:#fff;
+}
+
+.product-card:hover{
+transform:translateY(-6px);
+box-shadow:0 12px 28px rgba(0,0,0,0.2);
+}
+
+/* Image zoom */
+.product-img{
+height:200px;
+object-fit:cover;
+transition:transform .4s ease;
+}
+
+.product-card:hover .product-img{
+transform:scale(1.08);
+}
+
+/* Price */
+.product-price{
+font-size:18px;
+font-weight:600;
+color:#0d6efd;
+}
+
+/* Badge spacing */
+.badge{
+font-size:12px;
+padding:6px 10px;
+}
+footer a{
+transition:0.3s;
+}
+
+footer a:hover{
+color:white !important;
+transform:scale(1.2);
+}
+.nav-icon{
+cursor:pointer;
+transition:0.3s;
+}
+
+.nav-icon:hover{
+color:orange;
+transform:scale(1.2);
+}
+
+.navbar-brand{
+letter-spacing:1px;
+}
+
+.nav-link{
+transition:0.3s;
+}
+
+.nav-link:hover{
+color:orange !important;
+}
+.eccomerce-title {
+  font-weight: bold;
+  font-size: 2.2rem;
+
+  background: linear-gradient(90deg, #ff6a00, #ee0979, #6a11cb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.25);
+}
